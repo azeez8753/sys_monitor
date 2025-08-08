@@ -252,3 +252,5 @@
   252  git config --global user.name "azeez8753"
   253  git config --global user.email "azeez092004@gmail.com"
   254  ./monitor.sh
+  255  azeez8753
+  256  ./monitor.sh
