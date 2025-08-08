@@ -1,0 +1,254 @@
+    1  ls
+    2  azeez2004
+    3  cd
+    4  sudo
+    5  ld
+    6  ls
+    7  pwd
+    8  cd ..
+    9  ls
+   10  cd
+   11  pwd
+   12  ls-r
+   13  ls -r
+   14  pwd
+   15  ssh -i azeez_aws1.pem ec2-user@ec2-13-61-178-69.eu-north-1.compute.amazonaws.com
+   16  cd downloads
+   17  clear
+   18  cd ..
+   19  mkdir dir1
+   20  cd ..
+   21  mkdir dir1
+   22  cd ..
+   23  ls
+   24  cd home
+   25  mkdir dir1
+   26  cd azeez/
+   27  mkdir dir1
+   28  cd dir1
+   29  pwd
+   30  cd dir1
+   31  pwd
+   32  cd ..
+   33  pwd
+   34  cd dir1
+   35  pwd
+   36  cd dir1
+   37  cd ..
+   38  cd dir1
+   39  pwd
+   40  cd azeez/
+   41  cd dir1
+   42  ls
+   43  chmod 400 "azeez_aws1.pem"
+   44  ssh -i "azeez_aws1.pem" ec2-user@ec2-13-61-178-69.eu-north-1.compute.amazonaws.com
+   45  ls
+   46  pwd
+   47  cd ..
+   48  ls
+   49  cd ..
+   50  ls
+   51  cd mnt
+   52  ls
+   53  cd c
+   54  ls
+   55  cd users
+   56  ls
+   57  cd abdul.azeez/
+   58  ls
+   59  cd downloads
+   60  ls
+   61  pwd
+   62  scp azeez_aws.pem /home/azeez/dir1
+   63  scp azeez_aws1.pem /home/azeez/dir1
+   64  sudo apt update
+   65  sudo apt install autossh
+   66  ssh-copy-id -i ~/.ssh/id_ed25519.pub youruser@your-ec2-ip
+   67  logout
+   68  ssh -i "azeez_aws1.pem" ec2-user@ec2-13-60-67-185.eu-north-1.compute.amazonaws.com
+   69  ls -a
+   70  cat dir1
+   71  cd dir1
+   72  cat dir1
+   73  cd ..
+   74  pws
+   75  pwd
+   76  cd .ssh
+   77  ls -a
+   78  ssh-keygen -t rsa -b 4096 -f ~/.ssh/azeez_aws1.pem
+   79  ls -a
+   80  logout
+   81  pwd
+   82  ls
+   83  cd dir1
+   84  ls
+   85  cd''
+   86  ls
+   87  ec2-13-60-89-110.eu-north-1.compute.amazonaws.com
+   88  pwd
+   89  ls
+   90  rmdir dir1
+   91  rm dir1
+   92  ssh -i azeez_aws1.pem ec2-user@13.60.89.110
+   93  chmod 400 "azeez_aws1.pem"
+   94  ssh -i azeez_aws1.pem ec2-user@13.60.89.110
+   95  pwd
+   96  ls
+   97  chmod 400 "azeez_aws1.pem"
+   98  ssh -i azeez_aws1.pem ubuntu@13.60.89.110
+   99  chmod 400 azeez_aws1.pem
+  100  ssh -i azeez_aws1.pem ubuntu@13.60.89.110
+  101  chmod 400 azeez_aws1.pem
+  102  ssh -i azeez_aws1.pem ubuntu@13.60.89.110
+  103  pwd
+  104  ls
+  105  ssh -i azeez_aws1.pem ec2-user@13.60.89.110
+  106  pwd
+  107  ls
+  108  ssh -i azeez_aws1.pem ec2-user@13.60.89.110
+  109  ssh ec2-user@13.60.89.110
+  110  pwd
+  111  ls
+  112  cd ..
+  113  cd..
+  114  cd ..
+  115  ls
+  116  ssh ec2-user@13.60.89.110
+  117  pwd
+  118  ls
+  119  cd home
+  120  ls
+  121  cd azeez
+  122  ls
+  123  sudo vi /etc/ssh/sshd_config
+  124  pwd
+  125  ssh -i azeez_aws1.pem ec2-user@13.60.89.110
+  126  logout
+  127  #!/bin/bash
+  128  # Input parameters
+  129  input_file="$1"
+  130  output_file="$2"
+  131  num_lines="$3"
+  132  # Validate input
+  133  if [[ ! -f "$input_file" ]]; then   echo "Error: Input file does not exist.";   exit 1; fi
+  134  input_file="$1"
+  135  output_file="$2"
+  136  num_lines="$3"
+  137  if [[ ! -f "$input_file" ]]; then   echo "Error: Input file does not exist.";   exit 1; fi
+  138  input_file="$1"
+  139  output_file="$2"
+  140  num_lines="$3"
+  141  if [[ ! -f "$input_file" ]]; then   echo "Error: Input file does not exist.";   exit 1; fi
+  142  pwd
+  143  ls
+  144  cd dir1
+  145  ls
+  146  cd ..
+  147  ls
+  148  mkdir azeez1
+  149  cd azeez
+  150  mkdir azeez1
+  151  ls
+  152  pwd
+  153  rmdir azeez1
+  154  ped
+  155  pwd
+  156  ls
+  157  touch input.txt
+  158  nano input.txt
+  159  cat input.txt
+  160  touch output.txt
+  161  touch az.sh
+  162  nano az.sh
+  163  cat output.txt
+  164  chmod +x move_lines.sh
+  165  chmod +x az.sh
+  166  ls -l az.sh
+  167  ./az.sh input.txt output.txt 3
+  168  cat output.txt
+  169  cat input.txt
+  170  nano az.sh
+  171  ./az.sh input.txt output.txt 3
+  172  cat output.txt
+  173  chmod +x az.sh/shift_lines.sh source.txt dest.txt 10
+  174  chmod +x az.sh
+  175  ./az.sh input.txt output.txt 3
+  176  cat output.txt
+  177  nano az.sh
+  178  chmod +x az.sh
+  179  ./az.sh input.txt output.txt 3
+  180  cat output.txt
+  181  cat input.txt 
+  182  ./az.sh output.txt input.txt 3
+  183  cat input.txt 
+  184  cat output.txt
+  185  nano az.sh
+  186  ./az.sh output.txt input.txt 3
+  187  cat input.txt 
+  188  cat output.txt
+  189  nano az.sh
+  190  ./az.sh input.txt output.txt 3
+  191  cat output.txt
+  192  cat input.txt 
+  193  ./az.sh input.txt output.txt 2
+  194  cat output.txt
+  195  nano az.sh
+  196  ./az.sh input.txt output.txt 3
+  197  cat output.txt
+  198  cat input.txt 
+  199  nano az.sh
+  200  cat input.txt 
+  201  cat output.txt
+  202  pwd
+  203  ls
+  204  cat output
+  205  cat output.txt
+  206  cat az.sh
+  207  nano az.sh
+  208  nano input.txt
+  209  nano output.txt
+  210  chmod +x az.sh
+  211  ./az.sh input.txt output.txt 3
+  212  nano az.sh
+  213  ./az.sh input.txt output.txt 3
+  214  nano az.sh
+  215  ./az.sh input.txt output.txt 3
+  216  nano az.sh
+  217  ./az.sh input.txt output.txt 3
+  218  chmod +x az.sh
+  219  ./az.sh input.txt output.txt 3
+  220  nano az.sh
+  221  ./az.sh input.txt 3 output.txt
+  222  cat output.txt
+  223  clear
+  224  ls
+  225  cd 3
+  226  cat 3
+  227  rm 3
+  228  ls
+  229  clear
+  230  ls -a
+  231  cd .ssh
+  232  ls -a
+  233  cat id_rsa.pub
+  234  exit
+  235  cd .ssh
+  236  ls -a
+  237  cat id_rsa.pub
+  238  cd ..
+  239  ssh.ec2-user@13.61.181.8
+  240  ssh -i ec2-user@13.61.181.8
+  241  ssh  ec2-user@13.61.181.8
+  242  cd ~
+  243  git clone https://github.com/azeez8753/sys_monitor.git
+  244  cd sys_monitor
+  245  ls -a
+  246  la
+  247  ls
+  248  nano monitor.sh
+  249  chmod +x monitor.sh
+  250  ./monitor.sh
+  251  nano monitor.sh
+  252  git config --global user.name "azeez8753"
+  253  git config --global user.email "azeez092004@gmail.com"
+  254  ./monitor.sh
